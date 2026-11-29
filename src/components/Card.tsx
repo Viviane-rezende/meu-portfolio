@@ -8,7 +8,6 @@ interface CardProps {
   onClick?: () => void;
 }
 
-// Container genérico — use pra projeto, curso, emprego, etc.
 export default function Card({ title, children, footer, onClick }: CardProps) {
   return (
     <div className={`card${onClick ? " card-clickable" : ""}`} onClick={onClick}>
