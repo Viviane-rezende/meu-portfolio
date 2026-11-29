@@ -54,6 +54,7 @@ const projects = [
   { id: "EcoBalance", link: "/projetos/eco-balance", category: "3º Semestre", title: "Eco Balance", summary: "Plataforma de Rastreamento de Carbono - React, TypeScript" },
   { id: "QeM", link: "/projetos/qem", category: "4º Semestre", title: "Questões e Masmorras", summary: "Plataforma de Gamificação para Estudos - React Native, TypeScript" },
   { id: "EcoBalanceMobile", link: "/projetos/eco-balance-mobile", category: "5º Semestre", title: "Eco Balance Mobile", summary: "App mobile de rastreamento de carbono - React Native, TypeScript" },
+  { id: "AquaMonitor", link: "/projetos/aqua-monitor", category: "6º Semestre", title: "Aqua Monitor", summary: "Plataforma de monitoramento de aquários - Kotlin" },
 ];
 
 {/*const curso = [
@@ -155,7 +156,7 @@ export default function Home() {
     {projects.map((project) => (
       <Link
         key={project.id}
-        to={`/projetos/${project.id}`}
+        to={project.link}
         className="project-link"
       >
         <Card
